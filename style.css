@@ -1,0 +1,26 @@
+body{
+    background-image: url(https://budapest-images-2.myshopify.com/cdn/shop/files/20201111135641-ddf3eae3.jpg?v=1768430917&width=1200);
+    background-position: center;    /* háttér középre */
+    background-repeat: no-repeat;   /* háttér ne ismétlődjön */
+    background-size: cover;         /* háttér betakarja az egész ablakot és megtartja az aspect ratio-t */
+    background-attachment: fixed;   /* háttér helyben tartása (ha pl. plusz kontent és pl. lenne scrollbar)*/
+    margin: 0;
+}
+#clock-container{
+    display: flex;              /* flex-box */              
+    justify-content: center;    /* vízszintesen középre */
+    align-items: center;        /* függőlegesen középre + a kövi sor */
+    /* border: 2px solid; */
+    height: 100vh;              /* viewport height magasséga %-ban */
+}
+#clock{
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(5px); /* homályosítás az óra körül */
+    background-color: hsla(0, 0%, 100%, 0.1);   /* ködös megjelnítés - világos szürke */
+    width: 100%;                /* szélesség 100% */
+}
+
