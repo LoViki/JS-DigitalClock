@@ -7,7 +7,8 @@ body{
     margin: 0;
 }
 #clock-container{
-    display: flex;              /* flex-box */              
+    display: flex;              /* flex-box */     
+    /* display: grid;          */
     justify-content: center;    /* vízszintesen középre */
     align-items: center;        /* függőlegesen középre + a kövi sor */
     /* border: 2px solid; */
